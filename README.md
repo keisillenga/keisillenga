@@ -23,7 +23,7 @@ font=Righteous&size=35&center=true&vCenter=true&width=5000&height=70&duration=40
 <br/>
 <div align="center">
 <a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=github,python,javascript,html,css,mysql,java" /></br>
+<img src="https://skillicons.dev/icons?i=github,python,javascript,html,css,mysql,java,git" /></br>
 </a>
 </div>
 <div align="center">
